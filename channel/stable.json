@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "channel": "stable",
- "updated": "2026-12-29T11:19:44Z",
+ "updated": "2026-12-29T11:53:23Z",
  "game": null,
  "launcher": {
-  "version": "0.1.0",
-  "url": "https://github.com/theantipopau/southernspear-releases/releases/download/launcher-v0.1.0/SouthernSpearLauncher-0.1.0-win-x64.zip",
-  "sha256": "000fb71577f3a7e42df266001e32f4867c13b1acc31ed1738c4193776bbbc154",
-  "size": 58277303,
-  "notes": "Southern Spear Launcher 0.1.0 (Windows x64). Extract and run SouthernSpearLauncher.exe."
+  "version": "0.1.1",
+  "url": "https://github.com/theantipopau/southernspear-releases/releases/download/launcher-v0.1.1/SouthernSpearLauncher-0.1.1-win-x64.zip",
+  "sha256": "e1bc7002f91f1702c63b9f94b95fd91f9f41795ffe4848808e66530fc07aa338",
+  "size": 56870978,
+  "notes": "Southern Spear Launcher 0.1.1 (Windows x64). Unzip and run SouthernSpearLauncher.exe."
  }
 }
